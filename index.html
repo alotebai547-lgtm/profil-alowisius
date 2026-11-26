@@ -2,134 +2,175 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Profil Pribadi | Alowisius Tebai</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alowisius Tebai | Profil Pribadi</title>
+
+    <meta name="description" content="Website profil pribadi Alowisius Tebai, mahasiswa Informatika.">
+
+    <!-- KODE VERIFIKASI GOOGLE -->
+    <meta name="google-site-verification" content="GANTI_DENGAN_KODE_ASLI_GOOGLE">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #071426;
+            color: white;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #0d2340;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #168cff;
+        }
+
+        header h1 {
+            color: #45a5ff;
+        }
+
+        nav {
+            margin-top: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            color: #45a5ff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero img {
+            width: 170px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #168cff;
+            margin-bottom: 20px;
+        }
+
+        .hero h2 {
+            font-size: 30px;
+            color: #45a5ff;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: #102541;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 12px;
+            border-left: 4px solid #168cff;
+        }
+
+        section h2 {
+            color: #45a5ff;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: #0d2340;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-  <header>
-    <nav class="navbar">
-      <a href="#beranda" class="logo">AT<span>.</span></a>
+    <header>
+        <h1>ALOWISIUS TEBAI</h1>
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#tentang">Tentang Saya</a>
+            <a href="#pendidikan">Pendidikan</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
 
-      <button id="menuToggle" class="menu-toggle"
-        aria-label="Buka menu" aria-expanded="false">☰</button>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#beranda">Beranda</a></li>
-        <li><a href="#tentang">Tentang Saya</a></li>
-        <li><a href="#pendidikan">Pendidikan</a></li>
-        <li><a href="#keahlian">Keahlian</a></li>
-        <li><a href="#kontak">Kontak</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <!-- BERANDA -->
-    <section class="hero" id="beranda">
-      <div class="hero-text">
-        <p class="eyebrow">SELAMAT DATANG DI WEBSITE SAYA</p>
-
-        <h1>Halo, Saya <span>Alowisius Tebai</span></h1>
-
-        <h2>Mahasiswa Informatika</h2>
-
-        <p>
-          Saya adalah mahasiswa yang sedang mempelajari
-          perkembangan teknologi, ilmu komputer, dan
-          pengembangan website.
-        </p>
-
-        <a href="#tentang" class="btn">Kenali Saya</a>
-        <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
-      </div>
-
-      <div class="profile-card">
+    <div class="hero" id="beranda">
         <img src="foto-profil.webp"
-          alt="Foto profil Alowisius Tebai">
-        <h3>Alowisius Tebai</h3>
+             alt="Foto profil Alowisius Tebai">
+
+        <h2>Selamat Datang di Website Saya</h2>
         <p>Mahasiswa Informatika</p>
-        <p>Belajar • Berkarya • Berkembang</p>
-      </div>
-    </section>
+    </div>
 
-    <!-- TENTANG SAYA -->
-    <section id="tentang" class="section">
-      <p class="eyebrow">01 / TENTANG</p>
-      <h2>Tentang <span>Saya</span></h2>
+    <main class="container">
 
-      <p>
-        Perkenalkan, nama saya Alowisius Tebai.
-        Saya adalah seorang mahasiswa jurusan Informatika.
-        Saya memiliki ketertarikan untuk mempelajari
-        teknologi informasi dan ilmu komputer.
-      </p>
+        <section id="tentang">
+            <h2>Tentang Saya</h2>
+            <p>
+                Halo, nama saya Alowisius Tebai.
+                Saya adalah seorang mahasiswa yang sedang
+                mempelajari bidang teknologi informasi,
+                khususnya Informatika.
+            </p>
+        </section>
 
-      <p>
-        Saya ingin terus menambah pengetahuan,
-        mengembangkan kemampuan, dan mendapatkan
-        pengalaman dalam bidang teknologi.
-      </p>
-    </section>
+        <section id="pendidikan">
+            <h2>Pendidikan</h2>
+            <p>Status: Mahasiswa</p>
+            <p>Program Studi: Informatika</p>
+            <p>Perguruan Tinggi: Universitas</p>
+        </section>
 
-    <!-- PENDIDIKAN -->
-    <section id="pendidikan" class="section dark-section">
-      <p class="eyebrow">02 / PENDIDIKAN</p>
-      <h2>Riwayat <span>Pendidikan</span></h2>
+        <section id="minat">
+            <h2>Minat dan Kemampuan</h2>
+            <p>
+                Saya tertarik mempelajari pemrograman,
+                teknologi komputer, pengembangan website,
+                dan perkembangan teknologi informasi.
+            </p>
+        </section>
 
-      <div class="card">
-        <h3>Universitas</h3>
-        <p>Status: Mahasiswa</p>
-        <p>Jurusan: Informatika</p>
-      </div>
-    </section>
+        <section id="kontak">
+            <h2>Kontak</h2>
+            <p>Nama: Alowisius Tebai</p>
+            <p>Email: emailanda@example.com</p>
+        </section>
 
-    <!-- KEAHLIAN -->
-    <section id="keahlian" class="section">
-      <p class="eyebrow">03 / PENGEMBANGAN DIRI</p>
-      <h2>Minat dan <span>Keahlian</span></h2>
+    </main>
 
-      <div class="skills">
-        <div class="card">
-          <h3>Informatika</h3>
-          <p>Mempelajari ilmu komputer dan teknologi.</p>
-        </div>
-
-        <div class="card">
-          <h3>Pemrograman</h3>
-          <p>Belajar membuat program komputer.</p>
-        </div>
-
-        <div class="card">
-          <h3>Web Development</h3>
-          <p>Belajar HTML, CSS, dan JavaScript.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- KONTAK -->
-    <section id="kontak" class="section dark-section">
-      <p class="eyebrow">04 / KONTAK</p>
-      <h2>Hubungi <span>Saya</span></h2>
-
-      <p>
-        Terima kasih telah mengunjungi website
-        profil pribadi saya.
-      </p>
-
-      <p>Email: tambahkan-email-anda@example.com</p>
-    </section>
-  </main>
-
-  <footer>
-    <p>
-      &copy; <span id="year"></span>
-      Alowisius Tebai. Semua Hak Dilindungi.
-    </p>
-  </footer>
+    <footer>
+        <p>
+            &copy; 2026 Alowisius Tebai.
+            Semua Hak Dilindungi.
+        </p>
+    </footer>
 
 </body>
 </html>
