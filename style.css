@@ -1,0 +1,277 @@
+
+/* PENGATURAN DASAR */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #070b14;
+  color: white;
+  line-height: 1.7;
+}
+
+:root {
+  --biru: #3988ff;
+  --biru-muda: #76b1ff;
+  --hitam: #070b14;
+  --abu: #a4b0c4;
+}
+
+/* NAVIGASI */
+header {
+  background: #0d1422;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #25344a;
+}
+
+.navbar {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--biru);
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--biru-muda);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  color: white;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* BERANDA */
+.hero {
+  min-height: 600px;
+  padding: 80px 8%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  background: linear-gradient(120deg, #070b14, #102443);
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.eyebrow {
+  color: var(--biru-muda);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 5vw, 55px);
+  line-height: 1.2;
+}
+
+.hero h1 span,
+.section h2 span {
+  color: var(--biru-muda);
+}
+
+.hero h2 {
+  color: var(--biru-muda);
+  margin: 15px 0;
+}
+
+.hero-text > p:not(.eyebrow) {
+  color: var(--abu);
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--biru);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 7px;
+  text-decoration: none;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #1769d2;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--biru);
+}
+
+/* FOTO PROFIL */
+.profile-card {
+  width: 330px;
+  padding: 25px;
+  background: #111c2e;
+  border: 1px solid #263c5c;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.profile-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.profile-card h3 {
+  margin-bottom: 5px;
+}
+
+.profile-card p {
+  color: var(--abu);
+  font-size: 14px;
+}
+
+/* BAGIAN UMUM */
+.section {
+  padding: 85px 10%;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+
+.section > p:not(.eyebrow) {
+  color: var(--abu);
+  max-width: 800px;
+  margin: 12px auto;
+}
+
+.dark-section {
+  background: #0d1422;
+}
+
+/* KARTU */
+.card {
+  background: #111c2e;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #253b5a;
+  margin: 20px auto;
+  max-width: 650px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--biru);
+}
+
+.card h3 {
+  color: var(--biru-muda);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--abu);
+}
+
+/* KEAHLIAN */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: 30px auto 0;
+}
+
+.skills .card {
+  width: 100%;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #070b14;
+  color: var(--abu);
+  border-top: 1px solid #25344a;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: #0d1422;
+    padding: 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 60px 6%;
+  }
+
+  .profile-card {
+    max-width: 100%;
+  }
+
+  .skills {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 65px 7%;
+  }
+}
